@@ -1,15 +1,31 @@
 # 5586F_FUR9.0_OpenSourceSoftware
 
-#Environment
+## Identifiers
+|Item|Value
+|---|---
+|Chipset|5586F
+|Release|FUR9.0
+|FW Versions|862.900.X.Y
+|Download Link|https://d2mi77xcznxniv.cloudfront.net/index.html?file=5586F_FUR9.0.zip
 
-Individual build components may list different versions of Ubuntu for compilation in their respective readme / build instruction files, however, all modules here in were compiled successfully in Ubuntu 22.04
+## Environment
+Individual build components may list different versions of Ubuntu for compilation in their respective readme / build instruction files, however, all modules here in were compiled successfully in Ubuntu 22.04 (jammy).
 
-Pre-requisites on the Ubuntu : #Commands to run 1)sudo apt update 2)sudo apt-get install zip unzip
+## Preparing the Ubuntu Environment
+Run the following commands:
+```
+sudo apt-get update
+sudo apt-get install unzip 
+```
 
-#Build Instructions After downloading the zip file, run below commands
+## Build Instructions
+Run the following commands:
+```
+unzip 5586F_FUR9.0.zip
+cd 5586F_FUR9.0
+```
 
-1)unzip 5586F_FUR9.0.zip 2)cd 5586F_FUR9.0
+After running the above commands you can see the modules and a readme. For an easy and straightforward build follow the instructions in the readme file as-is. Each module also contains its own readme or build instruction file.
 
-Now after running the above commands you can see the modules and a readmefile , for easy and straight forward build follow instructions in readme file as is or each module contains its own readme or build instruction file ,follow each set of instructions individually and you can ignore errors that might showup when you run prepForBuild.sh , they are not crticial and doesn't conclude or play role in build's success.
-
-Download 5586F_FUR9.0 SourceCode Zip file here:https://d2mi77xcznxniv.cloudfront.net/index.html?file=5586F_FUR9.0.zip
+Download the source archive here:
+https://d2mi77xcznxniv.cloudfront.net/index.html?file=5586F_FUR9.0.zip
